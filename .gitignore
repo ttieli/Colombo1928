@@ -1,0 +1,25 @@
+# Lean / Lake build artifacts
+.lake/
+*.olean
+*.ilean
+*.trace
+
+# Local environment and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.yaml
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Operating systems
+.DS_Store
+Thumbs.db
+._*
